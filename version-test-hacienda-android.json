@@ -1,5 +1,5 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "mensajeActualizacion": "Banco de preguntas actualizado (32 temas)."
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "mensajeActualizacion": "Corrección: el tema 14 se rechazaba por un mínimo de integridad obsoleto (banco incompleto falso)."
 }
