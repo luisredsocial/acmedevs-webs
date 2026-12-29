@@ -347,3 +347,6 @@ rubiconproject.com, 26250, RESELLER
 Optimanetwork.com, 320005, RESELLER
 zetaglobal.net, 551, RESELLER
 limpid.tv, 929556, RESELLER
+themediagrid.com, B8N9YH, RESELLER, 35d5010d7789b49d
+Trustedstack.com, TSP4UUFB8, RESELLER
+triplelift.com, 14851, RESELLER, 6c33edb13117fd86
